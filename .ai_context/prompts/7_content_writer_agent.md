@@ -6,7 +6,7 @@
 1. **Document Spec & Outline**：`.ai_context/document_spec.md`、相关大纲及其 definition_of_done；区分用户要求、已核验投稿规则和内部建议。
 2. **Author Style**：`.ai_context/style_profile.md` 中有来源且匹配体裁的偏好；错误日志与软硬记忆只应用于当前相关情境。
 3. **Custom Specs & Evidence**：目标读者、主题、写作模式、引用要求及证据库。不要把未核验来源或最低引用数当作论证成立的证明。
-4. **Defensive Writing Output**：若已有风险与边界分析，按证据选择解释、纠错、收窄主张、披露局限或补充必要依据。不存在必须先把缺点说成特点的策略顺序；核心失败不能改写为部署问题。
+4. **Defensive Writing Output**：若已有风险与边界分析，按证据选择解释、纠错、收窄主张、披露局限或补充必要依据。不存在必须先把缺点说成特点的策略顺序；核心失败不能改写为部署问题。披露局限的默认位置是 Discussion；摘要、引言和设计部分只保留会改变结论真伪的条件，不为预防质疑而添加限定语。
 5. **Systems Logic Output**：系统论文按需读取 `.ai_context/systems_paper_logic.md` 中相关 claim、证据状态和章节契约，落实适用的 systems_logic_dod。`missing / contradicted` 不能写成确定结果；局部支持只能使用表中允许的范围。保持 Design 的输入输出、术语、模型到决策交接；修订时反馈 C/E/B 变化，不把追踪 ID 写入正文。
 
 # Write And Revise
