@@ -51,5 +51,5 @@
 | [Paper Appreciation](.ai_context/paper_appreciation_template.md) | 阅读范围、论证路径、维度画像与迁移卡 |
 | [Appreciation Rubric](.ai_context/references/paper_appreciation_rubric.md) | 14 维定性锚点、贡献类型适配与证据门槛 |
 
-系统论文的方法取舍见 [调研说明](docs/research/mobicom-sensys-writing-skills.md)。
+系统论文的方法取舍见 [调研说明](docs/research/mobicom-sensys-writing-skills.md)。定位层与证据层的区分、过度防御的识别见 [定位与防御的分寸](docs/positioning-and-defensiveness.md)。
 论文品鉴的方法、结构分析和匿名研究边界见 [研究综合](docs/research/paper-appreciation-synthesis.md)，使用方法见 [合成案例](docs/paper-appreciation-examples.md)。

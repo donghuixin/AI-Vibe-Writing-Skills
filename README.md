@@ -342,12 +342,12 @@ Scenario → Objective & Constraints → Prior Gap → Technical Challenge
 
 | 部分 | 应交付给读者的信息 |
 |---|---|
-| Abstract / Introduction | 具体场景与缺口、核心思路、可验证贡献及必要范围 |
+| Abstract / Introduction | 具体场景与缺口、核心洞察、可验证贡献；定位可以有野心，限定条件只留会改变结论真伪的 |
 | Background / Model | 后续决定所需概念、假设与关系；公式用于什么解释或决定 |
 | Design | 问题如何导向机制和实现决定，各模块传递什么 |
 | Implementation | 已实现配置、平台、在线与离线阶段及必要复现信息 |
 | Evaluation | 用匹配指标和比较条件检验主张，说明归因与不确定性 |
-| Discussion / Conclusion | 当前证据的边界、代价与可迁移认识，收束贡献 |
+| Discussion / Conclusion | 与愿景的差距、技术与工程的边界、后续路线和可迁移认识，收束贡献 |
 
 Design 的公式不必都导出控制决策，但应说明用途；模块名称和架构图不能替代关系解释。Evaluation 先列研究问题再选图表，区分 closest prior、可部署 baseline、简单替代方案和 oracle 的角色。
 
@@ -455,6 +455,10 @@ flowchart TD
 ## 防御性写作
 
 14 号角色用于投稿前风险预审或处理具体质疑。目标是把贡献、证据、局限和范围说明白，识别真实缺口并减少误解。合理批评可能意味着核心结论需要修正；距离、成本或样本量是否属于关键变量，取决于论文声称的能力。
+
+### 定位层与证据层
+
+标题、问题提法、核心洞察和 Towards 式愿景属于定位层，由作者按想开辟的方向来写；数字、条件及实测与仿真的区别属于证据层，必须如实。14 号角色只在证据层要求收紧，并把过度防御当作需要报告的问题：摘要里堆叠的限定语、提出系统时紧跟的局限清单、多处重复的边界声明，都建议合并、删除或移到 Discussion。差距在 Discussion 里写成路线。说明与正反例见 [定位与防御的分寸](docs/positioning-and-defensiveness.md)。
 
 ### 先判断事实，再选处理方式
 
@@ -823,6 +827,7 @@ AI-Vibe-Writing-Skills/
 ├── docs/
 │   ├── writing-guidelines.md
 │   ├── sentence-flow-examples.md
+│   ├── positioning-and-defensiveness.md
 │   ├── paper-appreciation-examples.md
 │   ├── migration.md
 │   └── research/
@@ -834,6 +839,7 @@ AI-Vibe-Writing-Skills/
 │   ├── test_style_lint.py
 │   ├── test_repository_validation.py
 │   ├── systems_paper_logic_cases.md
+│   ├── positioning_cases.md
 │   ├── revision_voice_cases.md
 │   ├── sentence_flow_cases.md
 │   ├── paper_appreciation_cases.md
@@ -955,7 +961,7 @@ python -m unittest discover -s tests -p "test_style_lint.py" -v
 
 若系统使用 `python3` 命令可相应替换；Windows 可使用 `py -3`，应确认所选版本满足要求。资源检查、工具测试与写作行为试用各有范围，不能互相替代。
 
-- [系统逻辑案例](tests/systems_paper_logic_cases.md)、[修订／作者语气案例](tests/revision_voice_cases.md)与[句间衔接案例](tests/sentence_flow_cases.md)用于独立试用：先给输入，再按实际输出核对。未逐案执行不记作通过。
+- [系统逻辑案例](tests/systems_paper_logic_cases.md)、[修订／作者语气案例](tests/revision_voice_cases.md)、[句间衔接案例](tests/sentence_flow_cases.md)与[定位与防御案例](tests/positioning_cases.md)用于独立试用：先给输入，再按实际输出核对。未逐案执行不记作通过。
 - [品鉴案例](tests/paper_appreciation_cases.md)覆盖阅读范围、归因混杂、贡献类型、匿名输出和迁移边界；它是行为测试材料，不是自动化测试通过声明。
 - [试用记录](tests/writing_trial_record.md)记录已执行的合成任务、实际表现与核对结果，包括句间衔接测试与本轮六项品鉴试用；逐项说明输入范围和未测内容。它们不代表真实论文录用效果。
 - [GitHub Actions](.github/workflows/validate.yml)配置了 Linux 与 Windows 上的资源校验和工具测试；实际运行状态以对应工作流记录为准。
